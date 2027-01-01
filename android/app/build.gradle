@@ -2,29 +2,31 @@ plugins {
     id "com.android.application"
 }
 
+// Native app: no WebView and no third-party libraries. Runs on Android 5.0 and newer.
 android {
     namespace "app.ignisx"
     compileSdk 35
 
     defaultConfig {
         applicationId "app.ignisx"
-        minSdk 26
-        targetSdk 35
-        versionCode 1
-        versionName "1.0.0"
+        minSdk 21
+        targetSdk 34
+        versionCode 2
+        versionName "2.0"
     }
 
-    // The web folder is packaged directly, so there is only one copy of the interface.
-    sourceSets {
-        main.assets.srcDirs = ["../../web"]
+    buildTypes {
+        release {
+            signingConfig signingConfigs.debug
+        }
     }
 
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
     }
-}
 
-dependencies {
-    implementation "androidx.webkit:webkit:1.12.1"
+    lint {
+        checkReleaseBuilds false
+    }
 }

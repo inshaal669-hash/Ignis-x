@@ -1,22 +1,60 @@
-# Builds an installable debug APK on GitHub's free runners. No computer needed.
+# Builds the APK, runs it on virtual Android screens, then publishes a download only if nothing crashed.
 name: Build APK
 on:
   push:
+    paths: ['android/**', 'tools/emulator_test.sh', '.github/workflows/build-apk.yml']
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
-  apk:
+  build:
     runs-on: ubuntu-latest
     steps:
-      # A plain clone works with both SHA-1 and SHA-256 repositories; actions/checkout@v4 does not.
-      - name: Get the source
-        run: git clone --depth 1 --branch "$GITHUB_REF_NAME" "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" .
+      # A plain clone works with both SHA-1 and SHA-256 repositories.
+      - run: git clone --depth 1 --branch "$GITHUB_REF_NAME" "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" .
       - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: 17
-      - name: Build
-        run: cd android && bash ./gradlew assembleDebug --no-daemon
+        with: { distribution: temurin, java-version: 17 }
+      - run: cd android && bash ./gradlew assembleRelease --no-daemon
+      - run: cp android/app/build/outputs/apk/release/app-release.apk IGNIS-X.apk
       - uses: actions/upload-artifact@v4
+        with: { name: apk, path: IGNIS-X.apk }
+  emulator:
+    needs: build
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        api: [22, 30]
+    steps:
+      - run: git clone --depth 1 --branch "$GITHUB_REF_NAME" "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" .
+      - uses: actions/download-artifact@v4
+        with: { name: apk }
+      - name: Allow hardware acceleration
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
         with:
-          name: ignis-x-apk
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          api-level: ${{ matrix.api }}
+          arch: x86_64
+          script: bash tools/emulator_test.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'shots-${{ matrix.api }}', path: shots }
+      # Also stored on a branch so the screenshots can be reviewed with git.
+      - name: Save screenshots
+        if: always()
+        run: |
+          cd shots && git init -q -b "shots-${{ matrix.api }}" --object-format=$(git -C .. rev-parse --show-object-format)
+          git add . && git -c user.name=ci -c user.email=ci@localhost commit -qm screenshots
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" "shots-${{ matrix.api }}"
+  release:
+    needs: emulator
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: apk }
+      - name: Publish download
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "v2.0.$GITHUB_RUN_NUMBER" IGNIS-X.apk -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "IGNIS X 2.0" --notes "Native Android app. No WebView. Android 5.0 or newer." --latest
