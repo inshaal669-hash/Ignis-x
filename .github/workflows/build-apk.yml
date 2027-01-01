@@ -7,7 +7,9 @@ jobs:
   apk:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # A plain clone works with both SHA-1 and SHA-256 repositories; actions/checkout@v4 does not.
+      - name: Get the source
+        run: git clone --depth 1 --branch "$GITHUB_REF_NAME" "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" .
       - uses: actions/setup-java@v4
         with:
           distribution: temurin

@@ -16,7 +16,9 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      # A plain clone works with both SHA-1 and SHA-256 repositories; actions/checkout@v4 does not.
+      - name: Get the source
+        run: git clone --depth 1 --branch "$GITHUB_REF_NAME" "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" .
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
