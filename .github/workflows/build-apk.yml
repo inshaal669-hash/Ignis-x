@@ -16,8 +16,14 @@ jobs:
         with: { distribution: temurin, java-version: 17 }
       - run: cd android && bash ./gradlew assembleRelease --no-daemon
       - run: cp android/app/build/outputs/apk/release/app-release.apk IGNIS-X.apk
+      - name: Build the Lite version (no notification access)
+        run: |
+          sed -i '/<service$/,/<\/service>/d' android/app/src/main/AndroidManifest.xml
+          ! grep -q NOTIFICATION android/app/src/main/AndroidManifest.xml
+          cd android && bash ./gradlew assembleRelease --no-daemon
+          cp app/build/outputs/apk/release/app-release.apk ../IGNIS-X-lite.apk
       - uses: actions/upload-artifact@v4
-        with: { name: apk, path: IGNIS-X.apk }
+        with: { name: apk, path: 'IGNIS-X*.apk' }
   emulator:
     needs: build
     runs-on: ubuntu-latest
@@ -57,4 +63,4 @@ jobs:
       - name: Publish download
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "v2.0.$GITHUB_RUN_NUMBER" IGNIS-X.apk -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "IGNIS X 2.0" --notes "Native Android app. No WebView. Android 5.0 or newer." --latest
+        run: gh release create "v2.0.$GITHUB_RUN_NUMBER" IGNIS-X.apk IGNIS-X-lite.apk -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "IGNIS X 2.0" --notes "Native Android app. No WebView. Android 5.0 or newer." --latest

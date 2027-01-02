@@ -34,6 +34,13 @@ tap "Turn on GPS"; tap "Continue"
 for i in $(seq 1 15); do adb emu geo fix 139.76$i 35.681$i 20 8 30; sleep 1; done
 shot 02-cockpit-gps
 sleep 8; shot 03-cockpit-signal-lost
+# Lite version: same app without the notification listener.
+adb install -r IGNIS-X-lite.apk || exit 1
+for s in Cockpit Music Connect; do
+  adb shell am force-stop app.ignisx
+  adb shell am start -n app.ignisx/.MainActivity --es screen "$s"
+  sleep 4; shot "lite-$s"
+done
 adb logcat -d > shots/logcat.txt
 if grep -A20 "FATAL EXCEPTION" shots/logcat.txt; then echo "CRASH"; exit 1; fi
 adb shell pidof app.ignisx || { echo "App is not running"; exit 1; }

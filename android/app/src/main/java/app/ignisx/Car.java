@@ -178,9 +178,19 @@ final class Car implements LocationListener {
         boolean playing, local;
     }
 
+    /** False in the Lite build, whose manifest leaves the notification listener out. */
+    boolean hasListener() {
+        try {
+            context.getPackageManager().getServiceInfo(new ComponentName(context, NotificationService.class), 0);
+            return true;
+        } catch (android.content.pm.PackageManager.NameNotFoundException e) {
+            return false;
+        }
+    }
+
     boolean notificationAccess() {
         String s = Settings.Secure.getString(context.getContentResolver(), "enabled_notification_listeners");
-        return s != null && s.contains(context.getPackageName() + "/");
+        return hasListener() && s != null && s.contains(context.getPackageName() + "/");
     }
 
     private MediaController session() {

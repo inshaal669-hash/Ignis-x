@@ -4,6 +4,9 @@ Intelligence in Motion. A native Android dashboard for a car screen. No WebView,
 
 **[Download IGNIS-X.apk](https://github.com/inshaal669-hash/Ignis-x/releases/latest/download/IGNIS-X.apk)** (Android 5.0 or newer)
 
+**[Download IGNIS-X-lite.apk](https://github.com/inshaal669-hash/Ignis-x/releases/latest/download/IGNIS-X-lite.apk)** if Play Protect
+blocks the full version. Lite has no notification access, so it cannot control other music apps or show Maps directions.
+
 ## Install on the car screen
 1. Uninstall any older IGNIS X.
 2. Open the download link in the screen's browser, or copy the APK over on a USB drive.

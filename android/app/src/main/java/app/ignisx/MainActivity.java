@@ -448,7 +448,7 @@ public class MainActivity extends Activity {
                     (int) (car.moving / 60), car.top > 0 ? speedText(car.top) : "–"));
             Car.Track t = car.track();
             set(title, t == null || t.title == null ? "Nothing playing" : t.title);
-            set(artist, t == null ? "Start a music app, or choose files" : (TextUtils.isEmpty(t.artist) ? "" : t.artist + " · ") + t.source);
+            set(artist, t == null ? car.hasListener() ? "Start a music app, or choose files" : "Choose music files" : (TextUtils.isEmpty(t.artist) ? "" : t.artist + " · ") + t.source);
             set(play, t == null ? "Files" : t.playing ? "Pause" : "Play");
         };
         return all;
@@ -507,7 +507,7 @@ public class MainActivity extends Activity {
         p.addView(row(button("Previous", false, () -> media(0)), play, button("Next", false, () -> media(2))));
         p.addView(row(button("Volume down", false, () -> car.volume(-1)), button("Volume up", false, () -> car.volume(1))));
         add(p, button("Choose music files", false, this::pickFiles));
-        if (!car.notificationAccess()) {
+        if (car.hasListener() && !car.notificationAccess()) {
             add(p, hint("To control Spotify, YouTube Music and other players, allow notification access."));
             add(p, button("Open notification access", false, () -> open(new Intent("android.settings.ACTION_NOTIFICATION_LISTENER_SETTINGS"))));
         }
@@ -773,10 +773,16 @@ public class MainActivity extends Activity {
         add(p, heading("Connectivity"));
         TextView info = text("", 16, theme.text, regular);
         add(p, info);
-        p.addView(row(button("Turn on GPS", false, this::askGps),
-                button("Bluetooth settings", false, () -> open(new Intent(Settings.ACTION_BLUETOOTH_SETTINGS))),
-                button("Notification access", false, () -> open(new Intent("android.settings.ACTION_NOTIFICATION_LISTENER_SETTINGS")))));
-        add(p, hint("Notification access lets IGNIS X control music players, list notifications while parked and show maps guidance. Nothing is stored or sent."));
+        View gpsButton = button("Turn on GPS", false, this::askGps);
+        View bluetooth = button("Bluetooth settings", false, () -> open(new Intent(Settings.ACTION_BLUETOOTH_SETTINGS)));
+        if (car.hasListener()) {
+            p.addView(row(gpsButton, bluetooth,
+                    button("Notification access", false, () -> open(new Intent("android.settings.ACTION_NOTIFICATION_LISTENER_SETTINGS")))));
+            add(p, hint("Notification access lets IGNIS X control music players, list notifications while parked and show maps guidance. Nothing is stored or sent."));
+        } else {
+            p.addView(row(gpsButton, bluetooth));
+            add(p, hint("Lite version: it does not control other music apps or read notifications."));
+        }
         TextView notes = body("");
         add(p, notes);
         refresh = () -> {
@@ -787,7 +793,8 @@ public class MainActivity extends Activity {
             int b = battery();
             info.setText("Internet:  " + (net != null && net.isConnected() ? net.getTypeName() : "Offline") + "\nBluetooth:  " + bt
                     + "\nGPS:  " + car.gpsText() + "\nBattery:  " + (b < 0 ? "Not reported" : b + "%")
-                    + "\nAdapter:  " + car.obdStatus + "\nNotification access:  " + (car.notificationAccess() ? "Allowed" : "Not allowed"));
+                    + "\nAdapter:  " + car.obdStatus
+                    + (car.hasListener() ? "\nNotification access:  " + (car.notificationAccess() ? "Allowed" : "Not allowed") : ""));
             StringBuilder s = new StringBuilder();
             NotificationService service = NotificationService.instance;
             if (service != null) {
