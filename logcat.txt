@@ -1,0 +1,898 @@
+--------- beginning of main
+I/AndroidRuntime( 2677): VM exiting with result code 1.
+D/AndroidRuntime( 2691): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 2691): CheckJNI is OFF
+E/memtrack( 2691): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2691): failed to load memtrack module: -2
+D/AndroidRuntime( 2691): Calling main entry com.android.commands.am.Am
+--------- beginning of system
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=app.ignisx/.MainActivity} from uid 0 on display 0
+V/WindowManager( 1483): addAppToken: AppWindowToken{1e852020 token=Token{329ab323 ActivityRecord{343c7452 u0 app.ignisx/.MainActivity t4}}} to stack=1 task=4 at 0
+V/WindowManager( 1483): Adding window Window{751639b u0 Starting app.ignisx} at 2 of 5 (after Window{233f7a24 u0 com.android.launcher/com.android.launcher2.Launcher})
+D/AndroidRuntime( 2691): Shutting down VM
+I/ActivityManager( 1483): Start proc 2702:app.ignisx/u0a53 for activity app.ignisx/.MainActivity
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 1536000
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+D/OpenGLRenderer( 2702): Use EGL_SWAP_BEHAVIOR_PRESERVED: true
+D/        ( 2702): HostConnection::get() New Host Connection established 0x7fe48d44df90, tid 2702
+D/Atlas   ( 2702): Validating map...
+V/WindowManager( 1483): Adding window Window{362eab13 u0 app.ignisx/app.ignisx.MainActivity} at 2 of 6 (before Window{751639b u0 Starting app.ignisx})
+D/        ( 2702): HostConnection::get() New Host Connection established 0x7fe4835543c0, tid 2719
+I/OpenGLRenderer( 2702): Initialized EGL, version 1.4
+D/EGL_emulation( 2702): eglCreateContext: 0x7fe486046e20: maj 3 min 0 rcv 3
+D/EGL_emulation( 2702): eglMakeCurrent: 0x7fe486046e20: ver 3 0
+E/eglCodecCommon( 2702): glUtilsParamSize: unknow param 0x00008cdf
+E/eglCodecCommon( 2702): glUtilsParamSize: unknow param 0x00008824
+D/OpenGLRenderer( 2702): Enabling debug mode 0
+D/EGL_emulation( 2702): eglMakeCurrent: 0x7fe486046e20: ver 3 0
+I/Choreographer( 2702): Skipped 32 frames!  The application may be doing too much work on its main thread.
+I/ActivityManager( 1483): Displayed app.ignisx/.MainActivity: +685ms
+I/art     ( 1483): Explicit concurrent mark sweep GC freed 4686(232KB) AllocSpace objects, 0(0B) LOS objects, 33% free, 6MB/10MB, paused 562us total 9.230ms
+W/CursorWrapperInner( 2328): Cursor finalized without prior close()
+E/SQLiteLog( 2350): (284) automatic index on view_events(_id)
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 819200
+D/        ( 1130): HostConnection::get() New Host Connection established 0x7f57ffc2c240, tid 2721
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/        ( 2730): HostConnection::get() New Host Connection established 0x7effcec4c320, tid 2730
+I/GlobalDismissManager( 2328): no sender configured
+D/AlertService( 2328): Beginning updateAlertNotification
+D/AlertService( 2328): No fired or scheduled alerts
+D/AlertService( 2328): Scheduling next alarm with AlarmScheduler. sEventReminderReceived: null
+D/AlarmScheduler( 2328): No events found starting within 1 week.
+I/InputReader( 1483): Reconfiguring input devices.  changes=0x00000010
+I/InputReader( 1483): Reconfiguring input devices.  changes=0x00000010
+I/InputReader( 1483): Reconfiguring input devices.  changes=0x00000010
+D/BackupManagerService( 1483): Received broadcast Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.android.calendar flg=0x4000010 (has extras) }
+D/BackupManagerService( 1483): Received broadcast Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.android.inputmethod.latin flg=0x4000010 (has extras) }
+D/BackupManagerService( 1483): Received broadcast Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.android.settings flg=0x4000010 (has extras) }
+D/BackupManagerService( 1483): Received broadcast Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.android.email flg=0x4000010 (has extras) }
+I/Launcher( 2152): Deferring update until onResume
+I/Launcher( 2152): Deferring update until onResume
+I/Launcher( 2152): Deferring update until onResume
+I/Launcher( 2152): Deferring update until onResume
+I/Launcher( 2152): Deferring update until onResume
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 819200
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/        ( 2737): HostConnection::get() New Host Connection established 0x7fef55c4c320, tid 2737
+D/AndroidRuntime( 2740): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 2740): CheckJNI is OFF
+E/memtrack( 2740): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2740): failed to load memtrack module: -2
+D/AndroidRuntime( 2740): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): Force stopping app.ignisx appid=10053 user=0: from pid 2740
+I/ActivityManager( 1483): Killing 2702:app.ignisx/u0a53 (adj 0): stop app.ignisx
+W/InputDispatcher( 1483): channel '362eab13 app.ignisx/app.ignisx.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+W/ActivityManager( 1483): Force removing ActivityRecord{343c7452 u0 app.ignisx/.MainActivity t4}: app died, no saved state
+E/InputDispatcher( 1483): channel '362eab13 app.ignisx/app.ignisx.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+E/JavaBinder( 1483): !!! FAILED BINDER TRANSACTION !!!
+W/InputDispatcher( 1483): Attempted to unregister already unregistered input channel '362eab13 app.ignisx/app.ignisx.MainActivity (server)'
+W/WindowManager( 1483): Failed looking up window
+W/WindowManager( 1483): java.lang.IllegalArgumentException: Requested window android.os.BinderProxy@3ea69602 does not exist
+W/WindowManager( 1483): 	at com.android.server.wm.WindowManagerService.windowForClientLocked(WindowManagerService.java:8540)
+W/WindowManager( 1483): 	at com.android.server.wm.WindowManagerService.windowForClientLocked(WindowManagerService.java:8531)
+W/WindowManager( 1483): 	at com.android.server.wm.WindowState$DeathRecipient.binderDied(WindowState.java:1142)
+W/WindowManager( 1483): 	at android.os.BinderProxy.sendDeathNotice(Binder.java:551)
+I/WindowState( 1483): WIN DEATH: null
+D/AndroidRuntime( 2740): Shutting down VM
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+W/InputMethodManagerService( 1483): Got RemoteException sending setActive(false) notification to pid 2702 uid 10053
+D/AndroidRuntime( 2751): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 2751): CheckJNI is OFF
+E/memtrack( 2751): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2751): failed to load memtrack module: -2
+D/AndroidRuntime( 2751): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=app.ignisx/.MainActivity (has extras)} from uid 0 on display 0
+V/WindowManager( 1483): addAppToken: AppWindowToken{1f2c4b99 token=Token{11e7ece0 ActivityRecord{2149bae3 u0 app.ignisx/.MainActivity t5}}} to stack=1 task=5 at 0
+V/WindowManager( 1483): Adding window Window{ba77f8 u0 Starting app.ignisx} at 2 of 5 (after Window{233f7a24 u0 com.android.launcher/com.android.launcher2.Launcher})
+D/AndroidRuntime( 2751): Shutting down VM
+I/ActivityManager( 1483): Start proc 2763:app.ignisx/u0a53 for activity app.ignisx/.MainActivity
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 1536000
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+D/OpenGLRenderer( 2763): Use EGL_SWAP_BEHAVIOR_PRESERVED: true
+D/        ( 2763): HostConnection::get() New Host Connection established 0x7fe48d44df90, tid 2763
+D/Atlas   ( 2763): Validating map...
+V/WindowManager( 1483): Adding window Window{6ceed0d u0 app.ignisx/app.ignisx.MainActivity} at 2 of 6 (before Window{ba77f8 u0 Starting app.ignisx})
+D/        ( 2763): HostConnection::get() New Host Connection established 0x7fe48351e6a0, tid 2780
+I/OpenGLRenderer( 2763): Initialized EGL, version 1.4
+D/EGL_emulation( 2763): eglCreateContext: 0x7fe486046920: maj 3 min 0 rcv 3
+D/EGL_emulation( 2763): eglMakeCurrent: 0x7fe486046920: ver 3 0
+E/eglCodecCommon( 2763): glUtilsParamSize: unknow param 0x00008cdf
+E/eglCodecCommon( 2763): glUtilsParamSize: unknow param 0x00008824
+D/OpenGLRenderer( 2763): Enabling debug mode 0
+D/EGL_emulation( 2763): eglMakeCurrent: 0x7fe486046920: ver 3 0
+I/ActivityManager( 1483): Displayed app.ignisx/.MainActivity: +857ms
+I/ActivityManager( 1483): Waited long enough for: ServiceRecord{1a8f6cbb u0 com.android.music/.MediaPlaybackService}
+D/TaskPersister( 1483): removeObsoleteFile: deleting file=4_task.xml
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 819200
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/        ( 2784): HostConnection::get() New Host Connection established 0x7f0bbbc4c320, tid 2784
+D/AndroidRuntime( 2787): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 2787): CheckJNI is OFF
+E/memtrack( 2787): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2787): failed to load memtrack module: -2
+D/AndroidRuntime( 2787): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): Force stopping app.ignisx appid=10053 user=0: from pid 2787
+I/ActivityManager( 1483): Killing 2763:app.ignisx/u0a53 (adj 0): stop app.ignisx
+W/InputDispatcher( 1483): channel '6ceed0d app.ignisx/app.ignisx.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+E/InputDispatcher( 1483): channel '6ceed0d app.ignisx/app.ignisx.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+I/WindowState( 1483): WIN DEATH: Window{6ceed0d u0 app.ignisx/app.ignisx.MainActivity}
+W/InputDispatcher( 1483): Attempted to unregister already unregistered input channel '6ceed0d app.ignisx/app.ignisx.MainActivity (server)'
+W/ActivityManager( 1483): Force removing ActivityRecord{2149bae3 u0 app.ignisx/.MainActivity t5}: app died, no saved state
+W/ActivityManager( 1483): Spurious death for ProcessRecord{29b7cf28 2763:app.ignisx/u0a53}, curProc for 2763: null
+D/AndroidRuntime( 2787): Shutting down VM
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+W/InputMethodManagerService( 1483): Got RemoteException sending setActive(false) notification to pid 2763 uid 10053
+I/ActivityManager( 1483): Waited long enough for: ServiceRecord{27772348 u0 com.android.calendar/.alerts.InitAlarmsService}
+D/AndroidRuntime( 2798): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 2798): CheckJNI is OFF
+E/memtrack( 2798): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2798): failed to load memtrack module: -2
+D/AndroidRuntime( 2798): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=app.ignisx/.MainActivity (has extras)} from uid 0 on display 0
+V/WindowManager( 1483): addAppToken: AppWindowToken{bae3272 token=Token{30e2337d ActivityRecord{164eb5d4 u0 app.ignisx/.MainActivity t6}}} to stack=1 task=6 at 0
+V/WindowManager( 1483): Adding window Window{2b095535 u0 Starting app.ignisx} at 2 of 5 (after Window{233f7a24 u0 com.android.launcher/com.android.launcher2.Launcher})
+D/AndroidRuntime( 2798): Shutting down VM
+I/ActivityManager( 1483): Start proc 2809:app.ignisx/u0a53 for activity app.ignisx/.MainActivity
+I/art     ( 1143): Explicit concurrent mark sweep GC freed 702(30KB) AllocSpace objects, 0(0B) LOS objects, 89% free, 119KB/1143KB, paused 266us total 4.908ms
+I/art     ( 1143): Explicit concurrent mark sweep GC freed 7(240B) AllocSpace objects, 0(0B) LOS objects, 89% free, 118KB/1142KB, paused 258us total 2.553ms
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 1536000
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+I/art     ( 1143): Explicit concurrent mark sweep GC freed 5(160B) AllocSpace objects, 0(0B) LOS objects, 89% free, 119KB/1143KB, paused 294us total 11.063ms
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+D/OpenGLRenderer( 2809): Use EGL_SWAP_BEHAVIOR_PRESERVED: true
+D/        ( 2809): HostConnection::get() New Host Connection established 0x7fe48d44df90, tid 2809
+D/Atlas   ( 2809): Validating map...
+V/WindowManager( 1483): Adding window Window{2c2fcc96 u0 app.ignisx/app.ignisx.MainActivity} at 2 of 6 (before Window{2b095535 u0 Starting app.ignisx})
+D/        ( 2809): HostConnection::get() New Host Connection established 0x7fe4835224e0, tid 2826
+I/OpenGLRenderer( 2809): Initialized EGL, version 1.4
+D/EGL_emulation( 2809): eglCreateContext: 0x7fe4860466a0: maj 3 min 0 rcv 3
+D/EGL_emulation( 2809): eglMakeCurrent: 0x7fe4860466a0: ver 3 0
+E/eglCodecCommon( 2809): glUtilsParamSize: unknow param 0x00008cdf
+E/eglCodecCommon( 2809): glUtilsParamSize: unknow param 0x00008824
+D/OpenGLRenderer( 2809): Enabling debug mode 0
+D/EGL_emulation( 2809): eglMakeCurrent: 0x7fe4860466a0: ver 3 0
+I/ActivityManager( 1483): Displayed app.ignisx/.MainActivity: +847ms
+D/TaskPersister( 1483): removeObsoleteFile: deleting file=5_task.xml
+D/AlarmManagerService( 1483): Kernel timezone updated to 0 minutes west of GMT
+D/AlarmManagerService( 1483): Setting time of day to sec=1798915497
+V/AlarmClock( 2258): AlarmInitReceiver android.intent.action.TIME_SET
+V/AlarmClock( 2258): AlarmInitReceiver finished
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 819200
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/        ( 2831): HostConnection::get() New Host Connection established 0x7fd15a04c320, tid 2831
+D/AndroidRuntime( 2834): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 2834): CheckJNI is OFF
+E/memtrack( 2834): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2834): failed to load memtrack module: -2
+D/AndroidRuntime( 2834): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): Force stopping app.ignisx appid=10053 user=0: from pid 2834
+I/ActivityManager( 1483): Killing 2809:app.ignisx/u0a53 (adj 0): stop app.ignisx
+W/InputDispatcher( 1483): channel '2c2fcc96 app.ignisx/app.ignisx.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+E/InputDispatcher( 1483): channel '2c2fcc96 app.ignisx/app.ignisx.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+W/ActivityManager( 1483): Force removing ActivityRecord{164eb5d4 u0 app.ignisx/.MainActivity t6}: app died, no saved state
+E/JavaBinder( 1483): !!! FAILED BINDER TRANSACTION !!!
+W/InputDispatcher( 1483): Attempted to unregister already unregistered input channel '2c2fcc96 app.ignisx/app.ignisx.MainActivity (server)'
+W/WindowManager( 1483): Failed looking up window
+W/WindowManager( 1483): java.lang.IllegalArgumentException: Requested window android.os.BinderProxy@18870fb1 does not exist
+W/WindowManager( 1483): 	at com.android.server.wm.WindowManagerService.windowForClientLocked(WindowManagerService.java:8540)
+W/WindowManager( 1483): 	at com.android.server.wm.WindowManagerService.windowForClientLocked(WindowManagerService.java:8531)
+W/WindowManager( 1483): 	at com.android.server.wm.WindowState$DeathRecipient.binderDied(WindowState.java:1142)
+W/WindowManager( 1483): 	at android.os.BinderProxy.sendDeathNotice(Binder.java:551)
+I/WindowState( 1483): WIN DEATH: null
+D/AndroidRuntime( 2834): Shutting down VM
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+W/InputMethodManagerService( 1483): Got RemoteException sending setActive(false) notification to pid 2809 uid 10053
+D/AndroidRuntime( 2845): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 2845): CheckJNI is OFF
+E/memtrack( 2845): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2845): failed to load memtrack module: -2
+D/AndroidRuntime( 2845): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=app.ignisx/.MainActivity (has extras)} from uid 0 on display 0
+V/WindowManager( 1483): addAppToken: AppWindowToken{1128746 token=Token{8a4721 ActivityRecord{372a0188 u0 app.ignisx/.MainActivity t7}}} to stack=1 task=7 at 0
+V/WindowManager( 1483): Adding window Window{2963b959 u0 Starting app.ignisx} at 2 of 5 (after Window{233f7a24 u0 com.android.launcher/com.android.launcher2.Launcher})
+D/AndroidRuntime( 2845): Shutting down VM
+I/ActivityManager( 1483): Start proc 2856:app.ignisx/u0a53 for activity app.ignisx/.MainActivity
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 1536000
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+D/OpenGLRenderer( 2856): Use EGL_SWAP_BEHAVIOR_PRESERVED: true
+D/        ( 2856): HostConnection::get() New Host Connection established 0x7fe48d44df90, tid 2856
+D/Atlas   ( 2856): Validating map...
+V/WindowManager( 1483): Adding window Window{3a87c92a u0 app.ignisx/app.ignisx.MainActivity} at 2 of 6 (before Window{2963b959 u0 Starting app.ignisx})
+D/        ( 2856): HostConnection::get() New Host Connection established 0x7fe48352f6d0, tid 2873
+I/OpenGLRenderer( 2856): Initialized EGL, version 1.4
+D/EGL_emulation( 2856): eglCreateContext: 0x7fe486046e20: maj 3 min 0 rcv 3
+D/EGL_emulation( 2856): eglMakeCurrent: 0x7fe486046e20: ver 3 0
+E/eglCodecCommon( 2856): glUtilsParamSize: unknow param 0x00008cdf
+E/eglCodecCommon( 2856): glUtilsParamSize: unknow param 0x00008824
+D/OpenGLRenderer( 2856): Enabling debug mode 0
+D/EGL_emulation( 2856): eglMakeCurrent: 0x7fe486046e20: ver 3 0
+I/ActivityManager( 1483): Displayed app.ignisx/.MainActivity: +845ms
+D/TaskPersister( 1483): removeObsoleteFile: deleting file=6_task.xml
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 819200
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/        ( 2877): HostConnection::get() New Host Connection established 0x7f5ba984c320, tid 2877
+D/AndroidRuntime( 2880): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 2880): CheckJNI is OFF
+E/memtrack( 2880): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2880): failed to load memtrack module: -2
+D/AndroidRuntime( 2880): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): Force stopping app.ignisx appid=10053 user=0: from pid 2880
+I/ActivityManager( 1483): Killing 2856:app.ignisx/u0a53 (adj 0): stop app.ignisx
+W/InputDispatcher( 1483): channel '3a87c92a app.ignisx/app.ignisx.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+E/InputDispatcher( 1483): channel '3a87c92a app.ignisx/app.ignisx.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+I/WindowState( 1483): WIN DEATH: Window{3a87c92a u0 app.ignisx/app.ignisx.MainActivity}
+W/InputDispatcher( 1483): Attempted to unregister already unregistered input channel '3a87c92a app.ignisx/app.ignisx.MainActivity (server)'
+W/ActivityManager( 1483): Force removing ActivityRecord{372a0188 u0 app.ignisx/.MainActivity t7}: app died, no saved state
+W/ActivityManager( 1483): Spurious death for ProcessRecord{ed8aac9 2856:app.ignisx/u0a53}, curProc for 2856: null
+D/AndroidRuntime( 2880): Shutting down VM
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+W/InputMethodManagerService( 1483): Got RemoteException sending setActive(false) notification to pid 2856 uid 10053
+D/AndroidRuntime( 2892): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 2892): CheckJNI is OFF
+E/memtrack( 2892): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2892): failed to load memtrack module: -2
+D/AndroidRuntime( 2892): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=app.ignisx/.MainActivity (has extras)} from uid 0 on display 0
+V/WindowManager( 1483): addAppToken: AppWindowToken{16e4e3e8 token=Token{4a3890b ActivityRecord{32bcd0da u0 app.ignisx/.MainActivity t8}}} to stack=1 task=8 at 0
+V/WindowManager( 1483): Adding window Window{e120e83 u0 Starting app.ignisx} at 2 of 5 (after Window{233f7a24 u0 com.android.launcher/com.android.launcher2.Launcher})
+D/AndroidRuntime( 2892): Shutting down VM
+I/ActivityManager( 1483): Start proc 2903:app.ignisx/u0a53 for activity app.ignisx/.MainActivity
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 1536000
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+W/ResourceType( 2903): No package identifier when getting value for resource number 0x00000000
+W/PackageManager( 2903): Failure retrieving resources for com.example.android.apis: Resource ID #0x0
+W/ResourceType( 2903): No package identifier when getting value for resource number 0x00000000
+W/PackageManager( 2903): Failure retrieving resources for com.android.browser: Resource ID #0x0
+W/ResourceType( 2903): No package identifier when getting value for resource number 0x00000000
+W/PackageManager( 2903): Failure retrieving resources for com.android.calculator2: Resource ID #0x0
+W/ResourceType( 2903): No package identifier when getting value for resource number 0x00000000
+W/PackageManager( 2903): Failure retrieving resources for com.android.calendar: Resource ID #0x0
+W/ResourceType( 2903): No package identifier when getting value for resource number 0x00000000
+W/PackageManager( 2903): Failure retrieving resources for com.android.camera: Resource ID #0x0
+W/ResourceType( 2903): No package identifier when getting value for resource number 0x00000000
+W/PackageManager( 2903): Failure retrieving resources for com.android.contacts: Resource ID #0x0
+W/ResourceType( 2903): No package identifier when getting value for resource number 0x00000000
+W/PackageManager( 2903): Failure retrieving resources for com.android.customlocale2: Resource ID #0x0
+W/ResourceType( 2903): No package identifier when getting value for resource number 0x00000000
+W/PackageManager( 2903): Failure retrieving resources for com.android.development_settings: Resource ID #0x0
+W/ResourceType( 2903): No package identifier when getting value for resource number 0x00000000
+W/PackageManager( 2903): Failure retrieving resources for com.android.providers.downloads.ui: Resource ID #0x0
+W/ResourceType( 2903): No package identifier when getting value for resource number 0x00000000
+W/PackageManager( 2903): Failure retrieving resources for com.android.email: Resource ID #0x0
+W/ResourceType( 2903): No package identifier when getting value for resource number 0x00000000
+W/PackageManager( 2903): Failure retrieving resources for com.android.mms: Resource ID #0x0
+W/ResourceType( 2903): No package identifier when getting value for resource number 0x00000000
+W/PackageManager( 2903): Failure retrieving resources for com.android.music: Resource ID #0x0
+W/ResourceType( 2903): No package identifier when getting value for resource number 0x00000000
+W/PackageManager( 2903): Failure retrieving resources for com.android.quicksearchbox: Resource ID #0x0
+W/ResourceType( 2903): No package identifier when getting value for resource number 0x00000000
+W/PackageManager( 2903): Failure retrieving resources for com.android.settings: Resource ID #0x0
+W/ResourceType( 2903): No package identifier when getting value for resource number 0x00000000
+W/PackageManager( 2903): Failure retrieving resources for com.android.speechrecorder: Resource ID #0x0
+W/ResourceType( 2903): No package identifier when getting value for resource number 0x00000000
+W/PackageManager( 2903): Failure retrieving resources for com.android.speechrecorder: Resource ID #0x0
+D/OpenGLRenderer( 2903): Use EGL_SWAP_BEHAVIOR_PRESERVED: true
+D/        ( 2903): HostConnection::get() New Host Connection established 0x7fe4834b1240, tid 2903
+D/Atlas   ( 2903): Validating map...
+V/WindowManager( 1483): Adding window Window{e0d1718 u0 app.ignisx/app.ignisx.MainActivity} at 2 of 6 (before Window{e120e83 u0 Starting app.ignisx})
+D/        ( 2903): HostConnection::get() New Host Connection established 0x7fe4835d5190, tid 2920
+I/OpenGLRenderer( 2903): Initialized EGL, version 1.4
+D/EGL_emulation( 2903): eglCreateContext: 0x7fe486046e20: maj 3 min 0 rcv 3
+D/EGL_emulation( 2903): eglMakeCurrent: 0x7fe486046e20: ver 3 0
+E/eglCodecCommon( 2903): glUtilsParamSize: unknow param 0x00008cdf
+E/eglCodecCommon( 2903): glUtilsParamSize: unknow param 0x00008824
+D/OpenGLRenderer( 2903): Enabling debug mode 0
+D/EGL_emulation( 2903): eglMakeCurrent: 0x7fe486046e20: ver 3 0
+I/Choreographer( 2903): Skipped 39 frames!  The application may be doing too much work on its main thread.
+I/ActivityManager( 1483): Displayed app.ignisx/.MainActivity: +811ms
+D/TaskPersister( 1483): removeObsoleteFile: deleting file=7_task.xml
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 819200
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/        ( 2924): HostConnection::get() New Host Connection established 0x7fac9144c320, tid 2924
+D/AndroidRuntime( 2927): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 2927): CheckJNI is OFF
+E/memtrack( 2927): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2927): failed to load memtrack module: -2
+D/AndroidRuntime( 2927): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): Force stopping app.ignisx appid=10053 user=0: from pid 2927
+I/ActivityManager( 1483): Killing 2903:app.ignisx/u0a53 (adj 0): stop app.ignisx
+W/InputDispatcher( 1483): channel 'e0d1718 app.ignisx/app.ignisx.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+E/InputDispatcher( 1483): channel 'e0d1718 app.ignisx/app.ignisx.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+W/ActivityManager( 1483): Force removing ActivityRecord{32bcd0da u0 app.ignisx/.MainActivity t8}: app died, no saved state
+I/WindowState( 1483): WIN DEATH: Window{e0d1718 u0 app.ignisx/app.ignisx.MainActivity}
+W/InputDispatcher( 1483): Attempted to unregister already unregistered input channel 'e0d1718 app.ignisx/app.ignisx.MainActivity (server)'
+D/AndroidRuntime( 2927): Shutting down VM
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+W/InputMethodManagerService( 1483): Got RemoteException sending setActive(false) notification to pid 2903 uid 10053
+D/AndroidRuntime( 2938): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 2938): CheckJNI is OFF
+E/memtrack( 2938): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2938): failed to load memtrack module: -2
+D/AndroidRuntime( 2938): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=app.ignisx/.MainActivity (has extras)} from uid 0 on display 0
+V/WindowManager( 1483): addAppToken: AppWindowToken{2cb14f65 token=Token{284ab05c ActivityRecord{2c4faecf u0 app.ignisx/.MainActivity t9}}} to stack=1 task=9 at 0
+V/WindowManager( 1483): Adding window Window{31caaef4 u0 Starting app.ignisx} at 2 of 5 (after Window{233f7a24 u0 com.android.launcher/com.android.launcher2.Launcher})
+D/AndroidRuntime( 2938): Shutting down VM
+I/ActivityManager( 1483): Start proc 2949:app.ignisx/u0a53 for activity app.ignisx/.MainActivity
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 1536000
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+D/OpenGLRenderer( 2949): Use EGL_SWAP_BEHAVIOR_PRESERVED: true
+D/        ( 2949): HostConnection::get() New Host Connection established 0x7fe48d44df90, tid 2949
+D/Atlas   ( 2949): Validating map...
+V/WindowManager( 1483): Adding window Window{2f9ee719 u0 app.ignisx/app.ignisx.MainActivity} at 2 of 6 (before Window{31caaef4 u0 Starting app.ignisx})
+D/        ( 2949): HostConnection::get() New Host Connection established 0x7fe483521080, tid 2966
+I/OpenGLRenderer( 2949): Initialized EGL, version 1.4
+D/EGL_emulation( 2949): eglCreateContext: 0x7fe486046920: maj 3 min 0 rcv 3
+D/EGL_emulation( 2949): eglMakeCurrent: 0x7fe486046920: ver 3 0
+E/eglCodecCommon( 2949): glUtilsParamSize: unknow param 0x00008cdf
+E/eglCodecCommon( 2949): glUtilsParamSize: unknow param 0x00008824
+D/OpenGLRenderer( 2949): Enabling debug mode 0
+D/EGL_emulation( 2949): eglMakeCurrent: 0x7fe486046920: ver 3 0
+I/ActivityManager( 1483): Displayed app.ignisx/.MainActivity: +829ms
+D/InitAlarmsService( 2328): Clearing and rescheduling alarms.
+D/TaskPersister( 1483): removeObsoleteFile: deleting file=8_task.xml
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 819200
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/        ( 2970): HostConnection::get() New Host Connection established 0x7fa74f04c320, tid 2970
+D/AndroidRuntime( 2973): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 2973): CheckJNI is OFF
+E/memtrack( 2973): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2973): failed to load memtrack module: -2
+D/AndroidRuntime( 2973): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): Force stopping app.ignisx appid=10053 user=0: from pid 2973
+I/ActivityManager( 1483): Killing 2949:app.ignisx/u0a53 (adj 0): stop app.ignisx
+W/InputDispatcher( 1483): channel '2f9ee719 app.ignisx/app.ignisx.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+W/ActivityManager( 1483): Force removing ActivityRecord{2c4faecf u0 app.ignisx/.MainActivity t9}: app died, no saved state
+E/InputDispatcher( 1483): channel '2f9ee719 app.ignisx/app.ignisx.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+E/JavaBinder( 1483): !!! FAILED BINDER TRANSACTION !!!
+W/InputDispatcher( 1483): Attempted to unregister already unregistered input channel '2f9ee719 app.ignisx/app.ignisx.MainActivity (server)'
+W/WindowManager( 1483): Failed looking up window
+W/WindowManager( 1483): java.lang.IllegalArgumentException: Requested window android.os.BinderProxy@235dc660 does not exist
+W/WindowManager( 1483): 	at com.android.server.wm.WindowManagerService.windowForClientLocked(WindowManagerService.java:8540)
+W/WindowManager( 1483): 	at com.android.server.wm.WindowManagerService.windowForClientLocked(WindowManagerService.java:8531)
+W/WindowManager( 1483): 	at com.android.server.wm.WindowState$DeathRecipient.binderDied(WindowState.java:1142)
+W/WindowManager( 1483): 	at android.os.BinderProxy.sendDeathNotice(Binder.java:551)
+I/WindowState( 1483): WIN DEATH: null
+D/AndroidRuntime( 2973): Shutting down VM
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+W/InputMethodManagerService( 1483): Got RemoteException sending setActive(false) notification to pid 2949 uid 10053
+D/AndroidRuntime( 2984): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 2984): CheckJNI is OFF
+E/memtrack( 2984): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2984): failed to load memtrack module: -2
+D/AndroidRuntime( 2984): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=app.ignisx/.MainActivity (has extras)} from uid 0 on display 0
+V/WindowManager( 1483): addAppToken: AppWindowToken{2c1ac889 token=Token{21f8790 ActivityRecord{1b695253 u0 app.ignisx/.MainActivity t10}}} to stack=1 task=10 at 0
+V/WindowManager( 1483): Adding window Window{194b8a8 u0 Starting app.ignisx} at 2 of 5 (after Window{233f7a24 u0 com.android.launcher/com.android.launcher2.Launcher})
+D/AndroidRuntime( 2984): Shutting down VM
+I/ActivityManager( 1483): Start proc 2995:app.ignisx/u0a53 for activity app.ignisx/.MainActivity
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 1536000
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+E/BluetoothAdapter( 2995): Bluetooth binder is null
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+D/OpenGLRenderer( 2995): Use EGL_SWAP_BEHAVIOR_PRESERVED: true
+D/        ( 2995): HostConnection::get() New Host Connection established 0x7fe48d44df90, tid 2995
+D/Atlas   ( 2995): Validating map...
+V/WindowManager( 1483): Adding window Window{1bb1d6fd u0 app.ignisx/app.ignisx.MainActivity} at 2 of 6 (before Window{194b8a8 u0 Starting app.ignisx})
+E/BluetoothAdapter( 2995): Bluetooth binder is null
+D/        ( 2995): HostConnection::get() New Host Connection established 0x7fe483521200, tid 3012
+I/OpenGLRenderer( 2995): Initialized EGL, version 1.4
+D/EGL_emulation( 2995): eglCreateContext: 0x7fe4860466a0: maj 3 min 0 rcv 3
+D/EGL_emulation( 2995): eglMakeCurrent: 0x7fe4860466a0: ver 3 0
+E/eglCodecCommon( 2995): glUtilsParamSize: unknow param 0x00008cdf
+E/eglCodecCommon( 2995): glUtilsParamSize: unknow param 0x00008824
+D/OpenGLRenderer( 2995): Enabling debug mode 0
+D/EGL_emulation( 2995): eglMakeCurrent: 0x7fe4860466a0: ver 3 0
+I/ActivityManager( 1483): Displayed app.ignisx/.MainActivity: +377ms
+E/BluetoothAdapter( 2995): Bluetooth binder is null
+E/BluetoothAdapter( 2995): Bluetooth binder is null
+E/BluetoothAdapter( 2995): Bluetooth binder is null
+E/BluetoothAdapter( 2995): Bluetooth binder is null
+E/BluetoothAdapter( 2995): Bluetooth binder is null
+E/BluetoothAdapter( 2995): Bluetooth binder is null
+E/BluetoothAdapter( 2995): Bluetooth binder is null
+D/TaskPersister( 1483): removeObsoleteFile: deleting file=9_task.xml
+E/BluetoothAdapter( 2995): Bluetooth binder is null
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 819200
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/        ( 3017): HostConnection::get() New Host Connection established 0x7f6b8004c320, tid 3017
+D/AndroidRuntime( 3020): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 3020): CheckJNI is OFF
+E/memtrack( 3020): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3020): failed to load memtrack module: -2
+D/AndroidRuntime( 3020): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): Force stopping app.ignisx appid=10053 user=0: from pid 3020
+I/ActivityManager( 1483): Killing 2995:app.ignisx/u0a53 (adj 0): stop app.ignisx
+W/InputDispatcher( 1483): channel '1bb1d6fd app.ignisx/app.ignisx.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+E/InputDispatcher( 1483): channel '1bb1d6fd app.ignisx/app.ignisx.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+I/WindowState( 1483): WIN DEATH: Window{1bb1d6fd u0 app.ignisx/app.ignisx.MainActivity}
+W/InputDispatcher( 1483): Attempted to unregister already unregistered input channel '1bb1d6fd app.ignisx/app.ignisx.MainActivity (server)'
+W/ActivityManager( 1483): Force removing ActivityRecord{1b695253 u0 app.ignisx/.MainActivity t10}: app died, no saved state
+W/ActivityManager( 1483): Spurious death for ProcessRecord{b6d5b31 2995:app.ignisx/u0a53}, curProc for 2995: null
+D/AndroidRuntime( 3020): Shutting down VM
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+W/InputMethodManagerService( 1483): Got RemoteException sending setActive(false) notification to pid 2995 uid 10053
+D/AndroidRuntime( 3031): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 3031): CheckJNI is OFF
+E/memtrack( 3031): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3031): failed to load memtrack module: -2
+D/AndroidRuntime( 3031): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=app.ignisx/.MainActivity (has extras)} from uid 0 on display 0
+V/WindowManager( 1483): addAppToken: AppWindowToken{a967633 token=Token{1d3019a2 ActivityRecord{a0b796d u0 app.ignisx/.MainActivity t11}}} to stack=1 task=11 at 0
+V/WindowManager( 1483): Adding window Window{157f3afa u0 Starting app.ignisx} at 2 of 5 (after Window{233f7a24 u0 com.android.launcher/com.android.launcher2.Launcher})
+D/AndroidRuntime( 3031): Shutting down VM
+I/ActivityManager( 1483): Start proc 3042:app.ignisx/u0a53 for activity app.ignisx/.MainActivity
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 1536000
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+D/OpenGLRenderer( 3042): Use EGL_SWAP_BEHAVIOR_PRESERVED: true
+D/        ( 3042): HostConnection::get() New Host Connection established 0x7fe48d44df90, tid 3042
+D/Atlas   ( 3042): Validating map...
+V/WindowManager( 1483): Adding window Window{acbf487 u0 app.ignisx/app.ignisx.MainActivity} at 2 of 6 (before Window{157f3afa u0 Starting app.ignisx})
+D/        ( 3042): HostConnection::get() New Host Connection established 0x7fe48351f240, tid 3059
+I/OpenGLRenderer( 3042): Initialized EGL, version 1.4
+D/EGL_emulation( 3042): eglCreateContext: 0x7fe486046e20: maj 3 min 0 rcv 3
+D/EGL_emulation( 3042): eglMakeCurrent: 0x7fe486046e20: ver 3 0
+E/eglCodecCommon( 3042): glUtilsParamSize: unknow param 0x00008cdf
+E/eglCodecCommon( 3042): glUtilsParamSize: unknow param 0x00008824
+D/OpenGLRenderer( 3042): Enabling debug mode 0
+D/EGL_emulation( 3042): eglMakeCurrent: 0x7fe486046e20: ver 3 0
+I/ActivityManager( 1483): Displayed app.ignisx/.MainActivity: +620ms
+D/TaskPersister( 1483): removeObsoleteFile: deleting file=10_task.xml
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 819200
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/        ( 3063): HostConnection::get() New Host Connection established 0x7f285dc4c320, tid 3063
+D/AndroidRuntime( 3066): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 3066): CheckJNI is OFF
+E/memtrack( 3066): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3066): failed to load memtrack module: -2
+D/AndroidRuntime( 3066): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): Force stopping app.ignisx appid=10053 user=0: from pid 3066
+I/ActivityManager( 1483): Killing 3042:app.ignisx/u0a53 (adj 0): stop app.ignisx
+W/ActivityManager( 1483): Force removing ActivityRecord{a0b796d u0 app.ignisx/.MainActivity t11}: app died, no saved state
+W/InputDispatcher( 1483): channel 'acbf487 app.ignisx/app.ignisx.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+E/InputDispatcher( 1483): channel 'acbf487 app.ignisx/app.ignisx.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+E/JavaBinder( 1483): !!! FAILED BINDER TRANSACTION !!!
+W/InputDispatcher( 1483): Attempted to unregister already unregistered input channel 'acbf487 app.ignisx/app.ignisx.MainActivity (server)'
+W/WindowManager( 1483): Failed looking up window
+W/WindowManager( 1483): java.lang.IllegalArgumentException: Requested window android.os.BinderProxy@2ff60cc6 does not exist
+W/WindowManager( 1483): 	at com.android.server.wm.WindowManagerService.windowForClientLocked(WindowManagerService.java:8540)
+W/WindowManager( 1483): 	at com.android.server.wm.WindowManagerService.windowForClientLocked(WindowManagerService.java:8531)
+W/WindowManager( 1483): 	at com.android.server.wm.WindowState$DeathRecipient.binderDied(WindowState.java:1142)
+W/WindowManager( 1483): 	at android.os.BinderProxy.sendDeathNotice(Binder.java:551)
+I/WindowState( 1483): WIN DEATH: null
+D/AndroidRuntime( 3066): Shutting down VM
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+W/InputMethodManagerService( 1483): Got RemoteException sending setActive(false) notification to pid 3042 uid 10053
+D/AndroidRuntime( 3077): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 3077): CheckJNI is OFF
+E/memtrack( 3077): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3077): failed to load memtrack module: -2
+D/AndroidRuntime( 3077): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=app.ignisx/.MainActivity (has extras)} from uid 0 on display 0
+V/WindowManager( 1483): addAppToken: AppWindowToken{20bb2de4 token=Token{1b350d77 ActivityRecord{8c13376 u0 app.ignisx/.MainActivity t12}}} to stack=1 task=12 at 0
+D/AndroidRuntime( 3077): Shutting down VM
+V/WindowManager( 1483): Adding window Window{1e6a346f u0 Starting app.ignisx} at 2 of 5 (after Window{233f7a24 u0 com.android.launcher/com.android.launcher2.Launcher})
+I/ActivityManager( 1483): Start proc 3088:app.ignisx/u0a53 for activity app.ignisx/.MainActivity
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 1536000
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+D/OpenGLRenderer( 3088): Use EGL_SWAP_BEHAVIOR_PRESERVED: true
+D/        ( 3088): HostConnection::get() New Host Connection established 0x7fe48d44df90, tid 3088
+D/Atlas   ( 3088): Validating map...
+V/WindowManager( 1483): Adding window Window{a874d68 u0 app.ignisx/app.ignisx.MainActivity} at 2 of 6 (before Window{1e6a346f u0 Starting app.ignisx})
+D/        ( 3088): HostConnection::get() New Host Connection established 0x7fe48351e5c0, tid 3105
+I/OpenGLRenderer( 3088): Initialized EGL, version 1.4
+D/EGL_emulation( 3088): eglCreateContext: 0x7fe486046ba0: maj 3 min 0 rcv 3
+D/EGL_emulation( 3088): eglMakeCurrent: 0x7fe486046ba0: ver 3 0
+E/eglCodecCommon( 3088): glUtilsParamSize: unknow param 0x00008cdf
+E/eglCodecCommon( 3088): glUtilsParamSize: unknow param 0x00008824
+D/OpenGLRenderer( 3088): Enabling debug mode 0
+D/EGL_emulation( 3088): eglMakeCurrent: 0x7fe486046ba0: ver 3 0
+I/ActivityManager( 1483): Displayed app.ignisx/.MainActivity: +849ms
+D/TaskPersister( 1483): removeObsoleteFile: deleting file=11_task.xml
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 819200
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/        ( 3109): HostConnection::get() New Host Connection established 0x7fd12a04c320, tid 3109
+D/AndroidRuntime( 3112): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 3112): CheckJNI is OFF
+E/memtrack( 3112): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3112): failed to load memtrack module: -2
+D/AndroidRuntime( 3112): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): Force stopping app.ignisx appid=10053 user=0: from pid 3112
+I/ActivityManager( 1483): Killing 3088:app.ignisx/u0a53 (adj 0): stop app.ignisx
+W/InputDispatcher( 1483): channel 'a874d68 app.ignisx/app.ignisx.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+E/InputDispatcher( 1483): channel 'a874d68 app.ignisx/app.ignisx.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+W/ActivityManager( 1483): Force removing ActivityRecord{8c13376 u0 app.ignisx/.MainActivity t12}: app died, no saved state
+I/WindowState( 1483): WIN DEATH: Window{a874d68 u0 app.ignisx/app.ignisx.MainActivity}
+W/InputDispatcher( 1483): Attempted to unregister already unregistered input channel 'a874d68 app.ignisx/app.ignisx.MainActivity (server)'
+D/AndroidRuntime( 3112): Shutting down VM
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+W/InputMethodManagerService( 1483): Got RemoteException sending setActive(false) notification to pid 3088 uid 10053
+D/AndroidRuntime( 3123): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 3123): CheckJNI is OFF
+E/memtrack( 3123): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3123): failed to load memtrack module: -2
+D/AndroidRuntime( 3123): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=app.ignisx/.MainActivity (has extras)} from uid 0 on display 0
+V/WindowManager( 1483): addAppToken: AppWindowToken{31dce098 token=Token{89fca7b ActivityRecord{3f44720a u0 app.ignisx/.MainActivity t13}}} to stack=1 task=13 at 0
+V/WindowManager( 1483): Adding window Window{1c470df3 u0 Starting app.ignisx} at 2 of 5 (after Window{233f7a24 u0 com.android.launcher/com.android.launcher2.Launcher})
+D/AndroidRuntime( 3123): Shutting down VM
+I/ActivityManager( 1483): Start proc 3134:app.ignisx/u0a53 for activity app.ignisx/.MainActivity
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 1536000
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+D/OpenGLRenderer( 3134): Use EGL_SWAP_BEHAVIOR_PRESERVED: true
+D/        ( 3134): HostConnection::get() New Host Connection established 0x7fe48d44df90, tid 3134
+D/Atlas   ( 3134): Validating map...
+V/WindowManager( 1483): Adding window Window{1d5841dc u0 app.ignisx/app.ignisx.MainActivity} at 2 of 6 (before Window{1c470df3 u0 Starting app.ignisx})
+D/        ( 3134): HostConnection::get() New Host Connection established 0x7fe483533040, tid 3151
+I/OpenGLRenderer( 3134): Initialized EGL, version 1.4
+D/EGL_emulation( 3134): eglCreateContext: 0x7fe486046e20: maj 3 min 0 rcv 3
+D/EGL_emulation( 3134): eglMakeCurrent: 0x7fe486046e20: ver 3 0
+E/eglCodecCommon( 3134): glUtilsParamSize: unknow param 0x00008cdf
+E/eglCodecCommon( 3134): glUtilsParamSize: unknow param 0x00008824
+D/OpenGLRenderer( 3134): Enabling debug mode 0
+D/EGL_emulation( 3134): eglMakeCurrent: 0x7fe486046e20: ver 3 0
+I/ActivityManager( 1483): Displayed app.ignisx/.MainActivity: +856ms
+D/TaskPersister( 1483): removeObsoleteFile: deleting file=12_task.xml
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 819200
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/        ( 3155): HostConnection::get() New Host Connection established 0x7f481c04c320, tid 3155
+D/AndroidRuntime( 3158): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 3158): CheckJNI is OFF
+E/memtrack( 3158): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3158): failed to load memtrack module: -2
+D/AndroidRuntime( 3158): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): Force stopping app.ignisx appid=10053 user=0: from pid 3158
+I/ActivityManager( 1483): Killing 3134:app.ignisx/u0a53 (adj 0): stop app.ignisx
+W/InputDispatcher( 1483): channel '1d5841dc app.ignisx/app.ignisx.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+E/InputDispatcher( 1483): channel '1d5841dc app.ignisx/app.ignisx.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+W/ActivityManager( 1483): Force removing ActivityRecord{3f44720a u0 app.ignisx/.MainActivity t13}: app died, no saved state
+I/WindowState( 1483): WIN DEATH: Window{1d5841dc u0 app.ignisx/app.ignisx.MainActivity}
+W/InputDispatcher( 1483): Attempted to unregister already unregistered input channel '1d5841dc app.ignisx/app.ignisx.MainActivity (server)'
+D/AndroidRuntime( 3158): Shutting down VM
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+W/InputMethodManagerService( 1483): Got RemoteException sending setActive(false) notification to pid 3134 uid 10053
+D/AndroidRuntime( 3169): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 3169): CheckJNI is OFF
+E/memtrack( 3169): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3169): failed to load memtrack module: -2
+D/AndroidRuntime( 3169): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=app.ignisx/.MainActivity (has extras)} from uid 0 on display 0
+V/WindowManager( 1483): addAppToken: AppWindowToken{259dda0c token=Token{3593b13f ActivityRecord{1bf8695e u0 app.ignisx/.MainActivity t14}}} to stack=1 task=14 at 0
+D/AndroidRuntime( 3169): Shutting down VM
+V/WindowManager( 1483): Adding window Window{10f08937 u0 Starting app.ignisx} at 2 of 5 (after Window{233f7a24 u0 com.android.launcher/com.android.launcher2.Launcher})
+I/ActivityManager( 1483): Start proc 3180:app.ignisx/u0a53 for activity app.ignisx/.MainActivity
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 1536000
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+D/OpenGLRenderer( 3180): Use EGL_SWAP_BEHAVIOR_PRESERVED: true
+D/        ( 3180): HostConnection::get() New Host Connection established 0x7fe48d44df90, tid 3180
+D/Atlas   ( 3180): Validating map...
+V/WindowManager( 1483): Adding window Window{629c110 u0 app.ignisx/app.ignisx.MainActivity} at 2 of 6 (before Window{10f08937 u0 Starting app.ignisx})
+D/        ( 3180): HostConnection::get() New Host Connection established 0x7fe483549e80, tid 3198
+I/OpenGLRenderer( 3180): Initialized EGL, version 1.4
+D/EGL_emulation( 3180): eglCreateContext: 0x7fe4834c5ec0: maj 3 min 0 rcv 3
+D/EGL_emulation( 3180): eglMakeCurrent: 0x7fe4834c5ec0: ver 3 0
+E/eglCodecCommon( 3180): glUtilsParamSize: unknow param 0x00008cdf
+E/eglCodecCommon( 3180): glUtilsParamSize: unknow param 0x00008824
+D/OpenGLRenderer( 3180): Enabling debug mode 0
+D/EGL_emulation( 3180): eglMakeCurrent: 0x7fe4834c5ec0: ver 3 0
+I/Choreographer( 3180): Skipped 43 frames!  The application may be doing too much work on its main thread.
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 1536000
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+I/ActivityManager( 1483): Displayed app.ignisx/.MainActivity: +979ms
+D/AndroidRuntime( 3200): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 3200): CheckJNI is OFF
+E/memtrack( 3200): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3200): failed to load memtrack module: -2
+D/AndroidRuntime( 3200): Calling main entry com.android.commands.uiautomator.Launcher
+I/art     ( 1483): Explicit concurrent mark sweep GC freed 31459(1834KB) AllocSpace objects, 16(256KB) LOS objects, 33% free, 7MB/11MB, paused 349us total 10.387ms
+D/TaskPersister( 1483): removeObsoleteFile: deleting file=13_task.xml
+E/AccessibilityNodeInfoDumper( 3200): failed to dump window to file
+E/AccessibilityNodeInfoDumper( 3200): java.io.FileNotFoundException: /sdcard/ui.xml: open failed: EROFS (Read-only file system)
+E/AccessibilityNodeInfoDumper( 3200): 	at libcore.io.IoBridge.open(IoBridge.java:456)
+E/AccessibilityNodeInfoDumper( 3200): 	at java.io.FileOutputStream.<init>(FileOutputStream.java:87)
+E/AccessibilityNodeInfoDumper( 3200): 	at java.io.FileOutputStream.<init>(FileOutputStream.java:72)
+E/AccessibilityNodeInfoDumper( 3200): 	at java.io.FileWriter.<init>(FileWriter.java:42)
+E/AccessibilityNodeInfoDumper( 3200): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpWindowToFile(AccessibilityNodeInfoDumper.java:82)
+E/AccessibilityNodeInfoDumper( 3200): 	at com.android.commands.uiautomator.DumpCommand.run(DumpCommand.java:99)
+E/AccessibilityNodeInfoDumper( 3200): 	at com.android.commands.uiautomator.Launcher.main(Launcher.java:83)
+E/AccessibilityNodeInfoDumper( 3200): 	at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
+E/AccessibilityNodeInfoDumper( 3200): 	at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:249)
+E/AccessibilityNodeInfoDumper( 3200): Caused by: android.system.ErrnoException: open failed: EROFS (Read-only file system)
+E/AccessibilityNodeInfoDumper( 3200): 	at libcore.io.Posix.open(Native Method)
+E/AccessibilityNodeInfoDumper( 3200): 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:186)
+E/AccessibilityNodeInfoDumper( 3200): 	at libcore.io.IoBridge.open(IoBridge.java:442)
+E/AccessibilityNodeInfoDumper( 3200): 	... 8 more
+W/AccessibilityNodeInfoDumper( 3200): Fetch time: 0ms
+W/WindowManager( 1483): Attempted to remove non-existing token: android.os.Binder@220db8d4
+D/AndroidRuntime( 3200): Shutting down VM
+D/AndroidRuntime( 3213): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 3213): CheckJNI is OFF
+E/memtrack( 3213): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3213): failed to load memtrack module: -2
+D/AndroidRuntime( 3213): Calling main entry com.android.commands.uiautomator.Launcher
+E/AccessibilityNodeInfoDumper( 3213): failed to dump window to file
+E/AccessibilityNodeInfoDumper( 3213): java.io.FileNotFoundException: /sdcard/ui.xml: open failed: EROFS (Read-only file system)
+E/AccessibilityNodeInfoDumper( 3213): 	at libcore.io.IoBridge.open(IoBridge.java:456)
+E/AccessibilityNodeInfoDumper( 3213): 	at java.io.FileOutputStream.<init>(FileOutputStream.java:87)
+E/AccessibilityNodeInfoDumper( 3213): 	at java.io.FileOutputStream.<init>(FileOutputStream.java:72)
+E/AccessibilityNodeInfoDumper( 3213): 	at java.io.FileWriter.<init>(FileWriter.java:42)
+E/AccessibilityNodeInfoDumper( 3213): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpWindowToFile(AccessibilityNodeInfoDumper.java:82)
+E/AccessibilityNodeInfoDumper( 3213): 	at com.android.commands.uiautomator.DumpCommand.run(DumpCommand.java:99)
+E/AccessibilityNodeInfoDumper( 3213): 	at com.android.commands.uiautomator.Launcher.main(Launcher.java:83)
+E/AccessibilityNodeInfoDumper( 3213): 	at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
+E/AccessibilityNodeInfoDumper( 3213): 	at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:249)
+E/AccessibilityNodeInfoDumper( 3213): Caused by: android.system.ErrnoException: open failed: EROFS (Read-only file system)
+E/AccessibilityNodeInfoDumper( 3213): 	at libcore.io.Posix.open(Native Method)
+E/AccessibilityNodeInfoDumper( 3213): 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:186)
+E/AccessibilityNodeInfoDumper( 3213): 	at libcore.io.IoBridge.open(IoBridge.java:442)
+E/AccessibilityNodeInfoDumper( 3213): 	... 8 more
+W/AccessibilityNodeInfoDumper( 3213): Fetch time: 1ms
+W/WindowManager( 1483): Attempted to remove non-existing token: android.os.Binder@2ad46d72
+D/AndroidRuntime( 3213): Shutting down VM
+I/MediaFocusControl( 1483):  AudioFocus  abandonAudioFocus() from android.media.AudioManager@54e4030com.android.music.MediaPlaybackService$3@2f0024a9
+D/AndroidRuntime( 3227): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 3227): CheckJNI is OFF
+E/memtrack( 3227): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3227): failed to load memtrack module: -2
+D/AndroidRuntime( 3227): Calling main entry com.android.commands.uiautomator.Launcher
+E/AccessibilityNodeInfoDumper( 3227): failed to dump window to file
+E/AccessibilityNodeInfoDumper( 3227): java.io.FileNotFoundException: /sdcard/ui.xml: open failed: EROFS (Read-only file system)
+E/AccessibilityNodeInfoDumper( 3227): 	at libcore.io.IoBridge.open(IoBridge.java:456)
+E/AccessibilityNodeInfoDumper( 3227): 	at java.io.FileOutputStream.<init>(FileOutputStream.java:87)
+E/AccessibilityNodeInfoDumper( 3227): 	at java.io.FileOutputStream.<init>(FileOutputStream.java:72)
+E/AccessibilityNodeInfoDumper( 3227): 	at java.io.FileWriter.<init>(FileWriter.java:42)
+E/AccessibilityNodeInfoDumper( 3227): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpWindowToFile(AccessibilityNodeInfoDumper.java:82)
+E/AccessibilityNodeInfoDumper( 3227): 	at com.android.commands.uiautomator.DumpCommand.run(DumpCommand.java:99)
+E/AccessibilityNodeInfoDumper( 3227): 	at com.android.commands.uiautomator.Launcher.main(Launcher.java:83)
+E/AccessibilityNodeInfoDumper( 3227): 	at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
+E/AccessibilityNodeInfoDumper( 3227): 	at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:249)
+E/AccessibilityNodeInfoDumper( 3227): Caused by: android.system.ErrnoException: open failed: EROFS (Read-only file system)
+E/AccessibilityNodeInfoDumper( 3227): 	at libcore.io.Posix.open(Native Method)
+E/AccessibilityNodeInfoDumper( 3227): 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:186)
+E/AccessibilityNodeInfoDumper( 3227): 	at libcore.io.IoBridge.open(IoBridge.java:442)
+E/AccessibilityNodeInfoDumper( 3227): 	... 8 more
+W/AccessibilityNodeInfoDumper( 3227): Fetch time: 0ms
+W/WindowManager( 1483): Attempted to remove non-existing token: android.os.Binder@df785c3
+D/AndroidRuntime( 3227): Shutting down VM
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 819200
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/        ( 3242): HostConnection::get() New Host Connection established 0x7febd604c320, tid 3242
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 819200
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/        ( 3247): HostConnection::get() New Host Connection established 0x7f33b744c320, tid 3247
+D/AndroidRuntime( 3255): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 3255): CheckJNI is OFF
+E/memtrack( 3255): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3255): failed to load memtrack module: -2
+D/AndroidRuntime( 3255): Calling main entry com.android.commands.pm.Pm
+D/DefContainer( 2637): Copying /data/local/tmp/IGNIS-X-lite.apk to base.apk
+W/PackageParser( 1483): Unknown element under <manifest>: queries at /data/app/vmdl452049384.tmp/base.apk Binary XML file line #29
+D/PackageManager( 1483): Renaming /data/app/vmdl452049384.tmp to /data/app/app.ignisx-2
+I/ActivityManager( 1483): Force stopping app.ignisx appid=10053 user=-1: uninstall pkg
+I/ActivityManager( 1483): Killing 3180:app.ignisx/u0a53 (adj 0): stop app.ignisx
+W/InputDispatcher( 1483): channel '629c110 app.ignisx/app.ignisx.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+E/InputDispatcher( 1483): channel '629c110 app.ignisx/app.ignisx.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+W/ActivityManager( 1483): Force removing ActivityRecord{1bf8695e u0 app.ignisx/.MainActivity t14}: app died, no saved state
+I/WindowState( 1483): WIN DEATH: Window{629c110 u0 app.ignisx/app.ignisx.MainActivity}
+W/InputDispatcher( 1483): Attempted to unregister already unregistered input channel '629c110 app.ignisx/app.ignisx.MainActivity (server)'
+I/PackageManager( 1483): Package app.ignisx codePath changed from /data/app/app.ignisx-1 to /data/app/app.ignisx-2; Retaining data and using new
+I/PackageManager( 1483): Running dexopt on: /data/app/app.ignisx-2/base.apk pkg=app.ignisx isa=x86_64 vmSafeMode=false
+E/cutils-trace( 3266): Error opening trace file: Permission denied (13)
+I/dex2oat ( 3266): /system/bin/dex2oat --zip-fd=5 --zip-location=/data/app/app.ignisx-2/base.apk --oat-fd=6 --oat-location=/data/dalvik-cache/x86_64/data@app@app.ignisx-2@base.apk@classes.dex --instruction-set=x86_64 --instruction-set-features=default --runtime-arg -Xms64m --runtime-arg -Xmx512m --swap-fd=11
+I/dex2oat ( 3266): Decided to run without swap.
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+W/InputMethodManagerService( 1483): Got RemoteException sending setActive(false) notification to pid 3180 uid 10053
+I/dex2oat ( 3266): dex2oat took 69.173ms (threads: 2) arena alloc=58KB java alloc=193KB native alloc=913KB free=7MB
+W/PackageManager( 1483): Code path for pkg : app.ignisx changing from /data/app/app.ignisx-1 to /data/app/app.ignisx-2
+W/PackageManager( 1483): Resource path for pkg : app.ignisx changing from /data/app/app.ignisx-1 to /data/app/app.ignisx-2
+I/ActivityManager( 1483): Force stopping app.ignisx appid=10053 user=-1: update pkg
+W/PackageManager( 1483): Unknown permission android.permission.BLUETOOTH_CONNECT in package app.ignisx
+I/ActivityManager( 1483): Force stopping app.ignisx appid=10053 user=0: pkg removed
+I/InputReader( 1483): Reconfiguring input devices.  changes=0x00000010
+W/ContextImpl( 2476): Calling a method in the system process without a qualified user: android.app.ContextImpl.startService:1692 android.content.ContextWrapper.startService:516 android.content.ContextWrapper.startService:516 com.android.keychain.KeyChainBroadcastReceiver.onReceive:12 android.app.ActivityThread.handleReceiver:2609 
+I/InputReader( 1483): Reconfiguring input devices.  changes=0x00000010
+I/InputReader( 1483): Reconfiguring input devices.  changes=0x00000010
+W/Settings( 1483): Setting install_non_market_apps has moved from android.provider.Settings.Global to android.provider.Settings.Secure, returning read-only value.
+I/art     ( 1854): Explicit concurrent mark sweep GC freed 8017(497KB) AllocSpace objects, 2(5MB) LOS objects, 39% free, 6MB/10MB, paused 330us total 32.430ms
+I/art     ( 1483): Explicit concurrent mark sweep GC freed 31017(1965KB) AllocSpace objects, 10(160KB) LOS objects, 33% free, 7MB/10MB, paused 587us total 41.672ms
+D/JobSchedulerService( 1483): Receieved: android.intent.action.PACKAGE_REMOVED
+D/BackupManagerService( 1483): Received broadcast Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:app.ignisx flg=0x4000010 (has extras) }
+I/art     ( 1483): WaitForGcToComplete blocked for 18.326ms for cause Explicit
+D/BackupManagerService( 1483): Received broadcast Intent { act=android.intent.action.PACKAGE_ADDED dat=package:app.ignisx flg=0x4000010 (has extras) }
+W/BackupManagerService( 1483): Removing schedule queue dupe of app.ignisx
+I/art     ( 1483): Explicit concurrent mark sweep GC freed 2894(149KB) AllocSpace objects, 0(0B) LOS objects, 33% free, 7MB/10MB, paused 531us total 30.954ms
+I/art     ( 3255): System.exit called, status: 0
+I/AndroidRuntime( 3255): VM exiting with result code 0.
+W/VoiceInteractionManagerService( 1483): no available voice recognition services found for user 0
+D/AndroidRuntime( 3274): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 3274): CheckJNI is OFF
+E/memtrack( 3274): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3274): failed to load memtrack module: -2
+D/AndroidRuntime( 3274): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): Force stopping app.ignisx appid=10053 user=0: from pid 3274
+D/AndroidRuntime( 3274): Shutting down VM
+D/AndroidRuntime( 3285): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 3285): CheckJNI is OFF
+E/memtrack( 3285): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3285): failed to load memtrack module: -2
+D/AndroidRuntime( 3285): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=app.ignisx/.MainActivity (has extras)} from uid 0 on display 0
+V/WindowManager( 1483): addAppToken: AppWindowToken{7d150ce token=Token{2017a1c9 ActivityRecord{1f8efdd0 u0 app.ignisx/.MainActivity t15}}} to stack=1 task=15 at 0
+V/WindowManager( 1483): Adding window Window{379cc101 u0 Starting app.ignisx} at 2 of 5 (after Window{233f7a24 u0 com.android.launcher/com.android.launcher2.Launcher})
+D/AndroidRuntime( 3285): Shutting down VM
+I/ActivityManager( 1483): Start proc 3296:app.ignisx/u0a53 for activity app.ignisx/.MainActivity
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 1536000
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+D/OpenGLRenderer( 3296): Use EGL_SWAP_BEHAVIOR_PRESERVED: true
+W/OpenGLRenderer( 2152): Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+W/OpenGLRenderer( 2152): Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+D/        ( 3296): HostConnection::get() New Host Connection established 0x7fe48d44df90, tid 3296
+D/Atlas   ( 3296): Validating map...
+V/WindowManager( 1483): Adding window Window{30eddc32 u0 app.ignisx/app.ignisx.MainActivity} at 2 of 6 (before Window{379cc101 u0 Starting app.ignisx})
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+D/        ( 3296): HostConnection::get() New Host Connection established 0x7fe483545cc0, tid 3313
+I/OpenGLRenderer( 3296): Initialized EGL, version 1.4
+D/EGL_emulation( 3296): eglCreateContext: 0x7fe4860466a0: maj 3 min 0 rcv 3
+D/EGL_emulation( 3296): eglMakeCurrent: 0x7fe4860466a0: ver 3 0
+E/eglCodecCommon( 3296): glUtilsParamSize: unknow param 0x00008cdf
+E/eglCodecCommon( 3296): glUtilsParamSize: unknow param 0x00008824
+D/OpenGLRenderer( 3296): Enabling debug mode 0
+D/EGL_emulation( 3296): eglMakeCurrent: 0x7fe4860466a0: ver 3 0
+I/ActivityManager( 1483): Displayed app.ignisx/.MainActivity: +874ms
+D/TaskPersister( 1483): removeObsoleteFile: deleting file=14_task.xml
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 819200
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/        ( 3317): HostConnection::get() New Host Connection established 0x7fafeb84c320, tid 3317
+D/AndroidRuntime( 3320): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 3320): CheckJNI is OFF
+E/memtrack( 3320): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3320): failed to load memtrack module: -2
+D/AndroidRuntime( 3320): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): Force stopping app.ignisx appid=10053 user=0: from pid 3320
+I/ActivityManager( 1483): Killing 3296:app.ignisx/u0a53 (adj 0): stop app.ignisx
+W/InputDispatcher( 1483): channel '30eddc32 app.ignisx/app.ignisx.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+E/InputDispatcher( 1483): channel '30eddc32 app.ignisx/app.ignisx.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+W/ActivityManager( 1483): Force removing ActivityRecord{1f8efdd0 u0 app.ignisx/.MainActivity t15}: app died, no saved state
+I/WindowState( 1483): WIN DEATH: Window{30eddc32 u0 app.ignisx/app.ignisx.MainActivity}
+W/InputDispatcher( 1483): Attempted to unregister already unregistered input channel '30eddc32 app.ignisx/app.ignisx.MainActivity (server)'
+D/AndroidRuntime( 3320): Shutting down VM
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+W/InputMethodManagerService( 1483): Got RemoteException sending setActive(false) notification to pid 3296 uid 10053
+D/AndroidRuntime( 3331): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 3331): CheckJNI is OFF
+E/memtrack( 3331): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3331): failed to load memtrack module: -2
+D/AndroidRuntime( 3331): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=app.ignisx/.MainActivity (has extras)} from uid 0 on display 0
+V/WindowManager( 1483): addAppToken: AppWindowToken{1e217d73 token=Token{2ff1b5e2 ActivityRecord{151cdead u0 app.ignisx/.MainActivity t16}}} to stack=1 task=16 at 0
+V/WindowManager( 1483): Adding window Window{ad01f3a u0 Starting app.ignisx} at 2 of 5 (after Window{233f7a24 u0 com.android.launcher/com.android.launcher2.Launcher})
+D/AndroidRuntime( 3331): Shutting down VM
+I/ActivityManager( 1483): Start proc 3342:app.ignisx/u0a53 for activity app.ignisx/.MainActivity
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 1536000
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/OpenGLRenderer( 3342): Use EGL_SWAP_BEHAVIOR_PRESERVED: true
+D/        ( 3342): HostConnection::get() New Host Connection established 0x7fe48d44df90, tid 3342
+D/Atlas   ( 3342): Validating map...
+V/WindowManager( 1483): Adding window Window{b8457c7 u0 app.ignisx/app.ignisx.MainActivity} at 2 of 6 (before Window{ad01f3a u0 Starting app.ignisx})
+D/        ( 3342): HostConnection::get() New Host Connection established 0x7fe483526390, tid 3359
+I/OpenGLRenderer( 3342): Initialized EGL, version 1.4
+D/EGL_emulation( 3342): eglCreateContext: 0x7fe4860466a0: maj 3 min 0 rcv 3
+D/EGL_emulation( 3342): eglMakeCurrent: 0x7fe4860466a0: ver 3 0
+E/eglCodecCommon( 3342): glUtilsParamSize: unknow param 0x00008cdf
+E/eglCodecCommon( 3342): glUtilsParamSize: unknow param 0x00008824
+D/OpenGLRenderer( 3342): Enabling debug mode 0
+D/EGL_emulation( 3342): eglMakeCurrent: 0x7fe4860466a0: ver 3 0
+I/ActivityManager( 1483): Displayed app.ignisx/.MainActivity: +860ms
+D/TaskPersister( 1483): removeObsoleteFile: deleting file=15_task.xml
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 819200
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/        ( 3363): HostConnection::get() New Host Connection established 0x7f559904c320, tid 3363
+D/AndroidRuntime( 3366): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 3366): CheckJNI is OFF
+E/memtrack( 3366): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3366): failed to load memtrack module: -2
+D/AndroidRuntime( 3366): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): Force stopping app.ignisx appid=10053 user=0: from pid 3366
+I/ActivityManager( 1483): Killing 3342:app.ignisx/u0a53 (adj 0): stop app.ignisx
+W/InputDispatcher( 1483): channel 'b8457c7 app.ignisx/app.ignisx.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+W/ActivityManager( 1483): Force removing ActivityRecord{151cdead u0 app.ignisx/.MainActivity t16}: app died, no saved state
+E/InputDispatcher( 1483): channel 'b8457c7 app.ignisx/app.ignisx.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+W/InputDispatcher( 1483): Attempted to unregister already unregistered input channel 'b8457c7 app.ignisx/app.ignisx.MainActivity (server)'
+W/WindowManager( 1483): Failed looking up window
+W/WindowManager( 1483): java.lang.IllegalArgumentException: Requested window android.os.BinderProxy@3510f506 does not exist
+W/WindowManager( 1483): 	at com.android.server.wm.WindowManagerService.windowForClientLocked(WindowManagerService.java:8540)
+W/WindowManager( 1483): 	at com.android.server.wm.WindowManagerService.windowForClientLocked(WindowManagerService.java:8531)
+W/WindowManager( 1483): 	at com.android.server.wm.WindowState$DeathRecipient.binderDied(WindowState.java:1142)
+W/WindowManager( 1483): 	at android.os.BinderProxy.sendDeathNotice(Binder.java:551)
+I/WindowState( 1483): WIN DEATH: null
+D/AndroidRuntime( 3366): Shutting down VM
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+W/InputMethodManagerService( 1483): Got RemoteException sending setActive(false) notification to pid 3342 uid 10053
+D/AndroidRuntime( 3377): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+D/AndroidRuntime( 3377): CheckJNI is OFF
+E/memtrack( 3377): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3377): failed to load memtrack module: -2
+D/AndroidRuntime( 3377): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=app.ignisx/.MainActivity (has extras)} from uid 0 on display 0
+V/WindowManager( 1483): addAppToken: AppWindowToken{256cc0b7 token=Token{3b86abb6 ActivityRecord{22bf7751 u0 app.ignisx/.MainActivity t17}}} to stack=1 task=17 at 0
+V/WindowManager( 1483): Adding window Window{2f2b7b8e u0 Starting app.ignisx} at 2 of 5 (after Window{233f7a24 u0 com.android.launcher/com.android.launcher2.Launcher})
+D/AndroidRuntime( 3377): Shutting down VM
+I/art     ( 1143): Explicit concurrent mark sweep GC freed 701(30KB) AllocSpace objects, 0(0B) LOS objects, 89% free, 119KB/1143KB, paused 865us total 4.751ms
+I/ActivityManager( 1483): Start proc 3388:app.ignisx/u0a53 for activity app.ignisx/.MainActivity
+I/art     ( 1143): Explicit concurrent mark sweep GC freed 5(160B) AllocSpace objects, 0(0B) LOS objects, 89% free, 118KB/1142KB, paused 280us total 2.675ms
+I/art     ( 1143): Explicit concurrent mark sweep GC freed 5(160B) AllocSpace objects, 0(0B) LOS objects, 89% free, 119KB/1143KB, paused 306us total 5.941ms
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 1536000
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+E/BluetoothAdapter( 3388): Bluetooth binder is null
+D/OpenGLRenderer( 3388): Use EGL_SWAP_BEHAVIOR_PRESERVED: true
+D/        ( 3388): HostConnection::get() New Host Connection established 0x7fe48d44df90, tid 3388
+D/Atlas   ( 3388): Validating map...
+V/WindowManager( 1483): Adding window Window{1414f7cb u0 app.ignisx/app.ignisx.MainActivity} at 2 of 6 (before Window{2f2b7b8e u0 Starting app.ignisx})
+E/BluetoothAdapter( 3388): Bluetooth binder is null
+D/EGL_emulation( 2152): eglMakeCurrent: 0x7fe486046920: ver 3 0
+D/        ( 3388): HostConnection::get() New Host Connection established 0x7fe483518b70, tid 3405
+I/OpenGLRenderer( 3388): Initialized EGL, version 1.4
+D/EGL_emulation( 3388): eglCreateContext: 0x7fe486046e20: maj 3 min 0 rcv 3
+D/EGL_emulation( 3388): eglMakeCurrent: 0x7fe486046e20: ver 3 0
+E/eglCodecCommon( 3388): glUtilsParamSize: unknow param 0x00008cdf
+E/eglCodecCommon( 3388): glUtilsParamSize: unknow param 0x00008824
+D/OpenGLRenderer( 3388): Enabling debug mode 0
+D/EGL_emulation( 3388): eglMakeCurrent: 0x7fe486046e20: ver 3 0
+I/ActivityManager( 1483): Displayed app.ignisx/.MainActivity: +468ms
+E/BluetoothAdapter( 3388): Bluetooth binder is null
+E/BluetoothAdapter( 3388): Bluetooth binder is null
+E/BluetoothAdapter( 3388): Bluetooth binder is null
+E/BluetoothAdapter( 3388): Bluetooth binder is null
+E/BluetoothAdapter( 3388): Bluetooth binder is null
+E/BluetoothAdapter( 3388): Bluetooth binder is null
+E/BluetoothAdapter( 3388): Bluetooth binder is null
+D/TaskPersister( 1483): removeObsoleteFile: deleting file=16_task.xml
+E/BluetoothAdapter( 3388): Bluetooth binder is null
+D/gralloc_ranchu( 1130): gralloc_alloc: Creating ashmem region of size 819200
+E/        ( 1130): goldfish_dma_create_region: failed to allocate DMA region. errno=25
+E/gralloc_ranchu( 1130): gralloc_alloc: Failed to create goldfish DMA region
+D/        ( 3409): HostConnection::get() New Host Connection established 0x7f0a4104c320, tid 3409
