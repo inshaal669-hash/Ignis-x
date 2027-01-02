@@ -148,6 +148,10 @@ public class MainActivity extends Activity {
         return t;
     }
 
+    private static void set(TextView view, CharSequence value) {
+        if (!TextUtils.equals(view.getText(), value)) view.setText(value);
+    }
+
     private TextView body(String s) {
         return text(s, 15, theme.text, regular);
     }
@@ -172,7 +176,7 @@ public class MainActivity extends Activity {
         TextView b = text(label, 15, strong ? theme.bg : theme.text, medium);
         b.setGravity(Gravity.CENTER);
         b.setBackground(box(strong ? theme.accent : theme.surface, strong ? theme.accent : theme.border));
-        b.setPadding(u(14), u(6), u(14), u(6));
+        b.setPadding(u(4), u(6), u(4), u(6));
         b.setMinHeight(u(46));
         b.setSingleLine(true);
         b.setEllipsize(TextUtils.TruncateAt.END);
@@ -200,7 +204,8 @@ public class MainActivity extends Activity {
     }
 
     private void add(LinearLayout parent, View child) {
-        LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(-1, -2);
+        LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(-1,
+                child.getLayoutParams() == null ? -2 : child.getLayoutParams().height);
         p.setMargins(0, u(3), 0, u(3));
         parent.addView(child, p);
     }
@@ -274,7 +279,7 @@ public class MainActivity extends Activity {
 
     private void header() {
         boolean h24 = car.prefs.getBoolean("h24", false);
-        clock.setText(new SimpleDateFormat(h24 ? "HH:mm" : "h:mm a", Locale.getDefault()).format(new Date()));
+        set(clock, new SimpleDateFormat(h24 ? "HH:mm" : "h:mm a", Locale.getDefault()).format(new Date()));
         StringBuilder s = new StringBuilder(new SimpleDateFormat("EEE d MMM", Locale.getDefault()).format(new Date()));
         String t = temperature();
         if (t != null) s.append("   ").append(t);
@@ -284,7 +289,7 @@ public class MainActivity extends Activity {
         if (net == null || !net.isConnected()) s.append("   Offline");
         int battery = battery();
         if (battery >= 0) s.append("   ").append(battery).append('%');
-        status.setText(s);
+        set(status, s);
     }
 
     private int battery() {
@@ -417,7 +422,7 @@ public class MainActivity extends Activity {
         TextView title = text("", 17, theme.text, medium), artist = hint("");
         title.setSingleLine(true);
         title.setEllipsize(TextUtils.TruncateAt.END);
-        artist.setSingleLine(true);
+        artist.setMaxLines(2);
         artist.setEllipsize(TextUtils.TruncateAt.END);
         add(side, title);
         add(side, artist);
@@ -434,17 +439,17 @@ public class MainActivity extends Activity {
         refresh = () -> {
             Float v = car.speed();
             gauge.set(v == null ? null : v * (mph ? 2.23694f : 3.6f), v == null ? car.gpsText() : "");
-            mode.setText(car.modeText());
-            gps.setText(car.gpsText());
+            set(mode, car.modeText());
+            set(gps, car.gpsText());
             turnOn.setVisibility(car.gpsOn ? View.GONE : View.VISIBLE);
             Location at = car.lastFix();
-            where.setText(car.hasFix() ? String.format(Locale.US, "%.4f, %.4f", at.getLatitude(), at.getLongitude()) : "Not available");
-            trip.setText(String.format(Locale.US, "%.1f %s\n%d min\nTop %s", car.distance / (mph ? 1609.344f : 1000f), mph ? "mi" : "km",
+            set(where, car.hasFix() ? String.format(Locale.US, "%.4f, %.4f", at.getLatitude(), at.getLongitude()) : "Not available");
+            set(trip, String.format(Locale.US, "%.1f %s\n%d min\nTop %s", car.distance / (mph ? 1609.344f : 1000f), mph ? "mi" : "km",
                     (int) (car.moving / 60), car.top > 0 ? speedText(car.top) : "–"));
             Car.Track t = car.track();
-            title.setText(t == null || t.title == null ? "Nothing playing" : t.title);
-            artist.setText(t == null ? "Start a music app, or choose files" : (TextUtils.isEmpty(t.artist) ? "" : t.artist + " · ") + t.source);
-            play.setText(t == null ? "Files" : t.playing ? "Pause" : "Play");
+            set(title, t == null || t.title == null ? "Nothing playing" : t.title);
+            set(artist, t == null ? "Start a music app, or choose files" : (TextUtils.isEmpty(t.artist) ? "" : t.artist + " · ") + t.source);
+            set(play, t == null ? "Files" : t.playing ? "Pause" : "Play");
         };
         return all;
     }
@@ -512,10 +517,10 @@ public class MainActivity extends Activity {
         }
         refresh = () -> {
             Car.Track t = car.track();
-            source.setText(t == null ? "No active source" : "Playing from " + t.source);
-            title.setText(t == null || t.title == null ? "Nothing playing" : t.title);
-            artist.setText(t == null || t.artist == null ? "" : t.artist);
-            play.setText(t != null && t.playing ? "Pause" : "Play");
+            set(source, t == null ? "No active source" : "Playing from " + t.source);
+            set(title, t == null || t.title == null ? "Nothing playing" : t.title);
+            set(artist, t == null || t.artist == null ? "" : t.artist);
+            set(play, t != null && t.playing ? "Pause" : "Play");
         };
         return scroll(p);
     }
@@ -532,7 +537,11 @@ public class MainActivity extends Activity {
         view("https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=" + Uri.encode(to));
     }
 
-    private void ask(String title, String value, java.util.function.Consumer<String> done) {
+    private interface Answer {
+        void accept(String text);
+    }
+
+    private void ask(String title, String value, Answer done) {
         EditText input = new EditText(this);
         input.setText(value);
         input.setSingleLine(true);
@@ -587,7 +596,7 @@ public class MainActivity extends Activity {
                     // Access was withdrawn.
                 }
             }
-            guide.setText(found);
+            set(guide, found);
         };
         return scroll(p);
     }
@@ -605,7 +614,7 @@ public class MainActivity extends Activity {
         add(p, codes);
         add(p, hint("Pair an ELM327 Bluetooth adapter in Android settings first. A Japanese-market Belta may answer only partly, or not at all."));
         refresh = () -> {
-            state.setText(car.obdStatus);
+            set(state, car.obdStatus);
             StringBuilder s = new StringBuilder();
             for (int i = 0; i < Obd.PIDS.length; i++) {
                 int pid = Obd.PIDS[i];
@@ -618,8 +627,8 @@ public class MainActivity extends Activity {
                 s.append('\n');
             }
             s.append("Battery (adapter):  ").append(car.obdConnected && !car.adapterVolts.isEmpty() ? car.adapterVolts : "–");
-            readings.setText(s);
-            codes.setText(car.faultCodes);
+            set(readings, s);
+            set(codes, car.faultCodes);
         };
         return scroll(p);
     }
