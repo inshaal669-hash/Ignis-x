@@ -19,7 +19,7 @@ Cockpit with GPS speed and trip, music controls, navigation shortcuts to your ma
 (needs an ELM327 Bluetooth adapter), installed apps, weather, connectivity, six colour presets and five speedometers.
 
 ## Limits
-- It is an app, not a replacement home screen.
+- Launcher: Settings → **Use as home screen**. Some car screens do not allow another home app. To undo it, turn the switch off.
 - Every build has a new signing key, so uninstall the old version before updating.
 - Tested on virtual Android 5.1 and 11 screens, not on a real car screen, GPS receiver or OBD adapter.
 

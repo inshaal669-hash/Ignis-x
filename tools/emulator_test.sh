@@ -34,6 +34,15 @@ tap "Turn on GPS"; tap "Continue"
 for i in $(seq 1 15); do adb emu geo fix 139.76$i 35.681$i 20 8 30; sleep 1; done
 shot 02-cockpit-gps
 sleep 8; shot 03-cockpit-signal-lost
+# Launcher switch: turn it on, press Home, and check the component is enabled.
+adb shell am force-stop app.ignisx
+adb shell am start -n app.ignisx/.MainActivity --es screen Settings
+sleep 4
+tap "Use as home screen (launcher):  Off"; shot launcher-dialog
+tap "Later"
+adb shell dumpsys package app.ignisx | grep -A3 enabledComponents | tee shots/launcher.txt
+grep -q "app.ignisx.Home" shots/launcher.txt || { echo "Launcher was not enabled"; exit 1; }
+adb shell input keyevent KEYCODE_HOME; sleep 3; shot launcher-home
 # Lite version: same app without the notification listener.
 adb install -r IGNIS-X-lite.apk || exit 1
 for s in Cockpit Music Connect; do

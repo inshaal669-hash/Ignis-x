@@ -38,6 +38,19 @@
             </intent-filter>
         </activity>
 
+        <!-- Off until the user turns on "Use as home screen" in Settings. -->
+        <activity-alias
+            android:name=".Home"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.HOME" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity-alias>
+
         <service
             android:name=".NotificationService"
             android:exported="false"
